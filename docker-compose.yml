@@ -1,0 +1,14 @@
+services:
+  node-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: my-node-app:v1
+
+    container_name: my-node-compose
+
+    ports:
+      - "4000:4000"
+
+    restart: unless-stopped
